@@ -1,0 +1,44 @@
+title: "Diego Collado | Portafolio"
+description: "Portafolio de un estudiante de informática"
+locale: "es-ES"
+url: "https://actividad21-3a.netlify.app"
+baseurl: ""
+
+theme: minimal-mistakes-jekyll
+minimal_mistakes_skin: "default"
+
+author:
+  name: "Diego Collado"
+  bio: "Estudiante de informática. Me interesan el despliegue web y la nube."
+  location: "Cantabria, España"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/Colladin"
+    - label: "Correo"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:diego.collado@educantabria.es"
+
+plugins:
+  - jekyll-feed
+  - jekyll-include-cache
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+exclude:
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
