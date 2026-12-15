@@ -42,3 +42,9 @@ exclude:
   - vendor/
   - Gemfile
   - Gemfile.lock
+  - _config.staging.yml
+  - _config.prod.yml
+  - desplegar.sh
+  - sitio.zip
+  - ejercicio3B.md
+  - capturas/
